@@ -1,7 +1,7 @@
 // Otomatik üretildi — FTR Lisans PWA Service Worker (istek-üzerine görsel/not önbelleği)
 const CACHE_PREFIX = "ftr-lisans-pwa-";
-const CACHE_NAME = CACHE_PREFIX + "76365b9a5838";
-const CORE_ASSETS = ["./","./apple-touch-icon.png","./assets/content-DkZlsKZd.js","./assets/index-CmzUzgpq.css","./assets/index-NRrw_wt_.js","./assets/plus-jakarta-sans-latin-ext-wght-italic-DJWiFoht.woff2","./assets/plus-jakarta-sans-latin-ext-wght-normal-DmpS2jIq.woff2","./assets/plus-jakarta-sans-latin-wght-italic-DnD1KgkH.woff2","./assets/plus-jakarta-sans-latin-wght-normal-eXO_dkmS.woff2","./assets/vendor-hIViRDeH.js","./icon-192.png","./icon-512.png","./icon.svg","./index.html","./manifest.webmanifest"];
+const CACHE_NAME = CACHE_PREFIX + "6d4dd5efdfbc";
+const CORE_ASSETS = ["./","./apple-touch-icon.png","./assets/content-DkZlsKZd.js","./assets/index-Bc4P4HeB.css","./assets/index-Bjt02VM0.js","./assets/plus-jakarta-sans-latin-ext-wght-italic-DJWiFoht.woff2","./assets/plus-jakarta-sans-latin-ext-wght-normal-DmpS2jIq.woff2","./assets/plus-jakarta-sans-latin-wght-italic-DnD1KgkH.woff2","./assets/plus-jakarta-sans-latin-wght-normal-eXO_dkmS.woff2","./assets/vendor-hIViRDeH.js","./icon-192.png","./icon-512.png","./icon.svg","./index.html","./manifest.webmanifest"];
 const ATLAS_ASSETS = ["./atlas/gray/gray207-clean.jpg","./atlas/gray/gray207.jpg","./atlas/klinik/603_Anatomy_of_Long_Bone.jpg","./atlas/klinik/Blausen_0801_SkeletalMuscle.png","./atlas/klinik/Illu_muscle_structure.jpg"];
 const NOTE_ASSETS = ["./data/notes/01_Lokomotor_Anatomi_ve_Doku_Biyomekanigi.json"];
 
